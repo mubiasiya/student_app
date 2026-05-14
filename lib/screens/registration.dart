@@ -101,6 +101,15 @@ class _RegistrationState extends State<Registration> {
       context,
       MaterialPageRoute(builder: (context) => StutentList(students: students)),
     );
+
+    name.clear();
+    email.clear();
+    phone.clear();
+    _dobController.clear();
+    selectedGender='';
+    selectedcourse='';
+    address.clear();
+
   }
 
   @override
